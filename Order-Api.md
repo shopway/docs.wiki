@@ -1,5 +1,5 @@
 ## New Order
-[**Http Hook**]: `YourUrl?type=NewOrder`
+**[Http Hook]**: `YourUrl?type=NewOrder`
 
 Body:
 ```json
