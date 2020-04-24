@@ -244,3 +244,63 @@ Response :
   }
 }
 ```
+
+## Single Order
+
+Api [Http Get]: `/api/ordertracking/app/details?orderNumber=ord-006812`
+
+Request Payload at body:
+Body:
+```json
+{
+  "isSuccess":true,
+  "data": {
+      "orderNumber":"ord-006729",
+      "status":"pickup",
+      "address":"House: 1,Flat: 1,Avenue: 1,Road: 1,Area:Anwar General Store (Rupnagar Abashik)",
+      "deliveryTime":"12:53 am",
+      "instructions":"",
+      "payToShop":794,
+      "shopperWillPay":814,
+      "discount":0,
+      "deliveryFee":20,
+      "orderItems":[
+        {
+          "_id":"5e8b73af5c4f0300160b3da7",
+          "name":"Bangla Product Name",
+          "quantity":1,
+          "unitPrice":665,
+          "packName":"Bangla Pack Name",
+          "packId":"5e47d6faa02d891390c4ccb5"
+        },
+        {
+          "_id":"5e8b73af5c4f0300160b3da6",
+          "name":"Bangla Product Name",
+          "quantity":1,
+          "unitPrice":48,
+		  "packName":"Bangla Pack Name",	
+          "packId":"5e47d6f7a02d891390c4cc68"
+        },
+        {
+          "_id":"5e8b73af5c4f0300160b3da5",
+          "name":"Bangla Product Name",
+          "quantity":1,
+          "unitPrice":81,
+          "packName":"Bangla Pack Name",
+          "packId":"5e47d6f9a02d891390c4cc99"
+        }],
+      "shopperName":"shuvo",
+      "shopperPhone":"01756192523",
+      "shopName":"Anwar General Store (Rupnagar Abashik)",
+      "shopPhone":"01719321589",
+      "shopLocation":{
+        "latitude":23.83991683987838,
+        "longitude":90.37606490552253
+      },
+      "shopperLocation":{
+        "latitude":0,
+        "longitude":0
+      }
+    }
+}
+```
