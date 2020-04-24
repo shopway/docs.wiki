@@ -27,7 +27,7 @@ Request Payload at body:
 }
 ```
 
-Http Hook: Your Url?type=OrderUpdated
+Http Hook: `Your Url?type=OrderUpdated`
 Body:
 ```json
 { 
