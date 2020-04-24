@@ -1,3 +1,29 @@
+## New Order
+Http Hook: `Your Url?type=NewOrder`
+
+Body:
+```json
+{
+      "shopLocation":{
+        "latitude":23.83991683987838,
+        "longitude":90.37606490552253
+      },
+      "shopperLocation":{
+        "latitude":0,
+        "longitude":0
+      },
+      "_id":"5e8b73af5c4f0300160b3dae",
+      "deliverymanId":"5e76187e37939f001692bc10",
+      "orderNumber":"ord-006729",
+      "address":"House: 1,Flat: 1,Avenue: 1,Road: 1,Area:Anwar General Store (Rupnagar Abashik)",
+      "totalPrice":794,
+      "shopName":"Anwar General Store (Rupnagar Abashik)",
+      "productCount":3,
+      "shopperName":"shuvo",
+      "deliveryTime":"12:53 am",
+      "__v":0
+    }
+```
 ## Order Update
 Api [Http Post]: `api/ordertracking/app/order/update`
 
@@ -28,6 +54,26 @@ Request Payload at body:
 ```
 
 Http Hook: `Your Url?type=OrderUpdated`
+
+Body:
+```json
+{ 
+    "orderNumber" : "ord-006812", 
+}
+```
+## Order Cancel 
+
+Api [Http Post]: `api/ordertracking/app/cancel`
+
+Request Payload at body:
+Body:
+```json
+{ 
+    "orderNumber" : "ord-006812", 
+}
+```
+Http Hook: `Your Url?type=OrderCanceled`
+
 Body:
 ```json
 { 
