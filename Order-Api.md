@@ -54,7 +54,7 @@ Request Payload at body:
 }
 ```
 
-Http Hook: `Your Url?type=OrderUpdated`
+**[Http Hook]**: `YourUrl?type=OrderUpdated`
 
 Body:
 ```json
@@ -64,26 +64,26 @@ Body:
 ```
 ## Order Cancel 
 
-Api [Http Post]: `api/ordertracking/app/cancel`
+**[Api Http Post]**: `api/ordertracking/app/cancel`
 
 Request Payload at body:
 
 ```json
 { 
-    "orderNumber" : "ord-006812", 
+    "orderNumber" : "ord-006812"
 }
 ```
-Http Hook: `Your Url?type=OrderCanceled`
+**[Http Hook]**: `YourUrl?type=OrderCanceled`
 
 Body:
 ```json
 { 
-    "orderNumber" : "ord-006812", 
+    "orderNumber" : "ord-006812" 
 }
 ```
 
 ## Order State Change
-Api [Http Post]: `api/ordertracking/app/changeState`
+**[Api Http Post]**: `api/ordertracking/app/changeState`
 
 Body:
 ```json
@@ -99,17 +99,17 @@ Allowed Status:
 * `OnTheWay`
 
 ## Order Accept
-Api [Http Post]: `/api/work/app/accept`
+**[Api Http Post]**: `/api/work/app/accept`
 
 Request Payload at body:
 ```json
 { 
-    "orderNumber" : "ord-006812", 
+    "orderNumber" : "ord-006812" 
 }
 ```
 
 ## Accepted Order List
-Api [Http Get]: `/api/ordertracking/app/deliveryman/accepted`
+**[Api Http Get]**: `/api/ordertracking/app/deliveryman/accepted`
 
 Body:
 ```json
