@@ -165,3 +165,82 @@ Body:
     }]
 }
 ```
+## Order Complete
+Api [Http Post]: `/api/ordertracking/app/complete`
+
+Request Payload at body:
+```json
+{ 
+    "orderNumber" : "ord-006812", 
+}
+```
+## Order History
+
+Api [Http Post]: `/api/orderhistory/app/history`
+
+Request Payload at body:
+```json
+{ 
+    "date" : 1587737477265
+}
+```
+
+Response :
+```json
+{
+  "isSuccess":true,
+  "data":{
+    "orders":[
+      {
+        "orderNumber":"ord-006724",
+        "status":"completed",
+        "address":"House: 1179,Flat: 05,Avenue: 12,Road: 10,Area:Anwar General Store (Rupnagar Abashik)",
+        "deliveryTime":"09:55 pm",
+        "instructions":"",
+        "payToShop":1170,
+        "shopperWillPay":1190,
+        "discount":0,
+        "deliveryFee":20,
+        "orderItems":[
+          {
+            "_id":"5e88a700ce00d600165a09c2",
+            "name":"Fresh Soyabean Oil,,",
+            "quantity":1,
+            "unitPrice":220,
+            "packName":"2ltr",
+            "packId":"5e47d6d8a02d891390c4c8e1"
+          },
+          {
+            "_id":"5e88a700ce00d600165a09c1",
+            "name":"Rupchanda Soyabean Oil (poly)..",
+            "quantity":1,
+            "unitPrice":120,
+            "packName":"1ltr",
+            "packId":"5e47d6d6a02d891390c4c8b0"
+          }],
+        "shopperName":"Plabon",
+        "shopperPhone":"01708459008",
+        "shopName":"Anwar General Store (Rupnagar Abashik)",
+        "shopPhone":"01719321589",
+        "shopLocation":{
+          "latitude":23.83991683987838,
+          "longitude":90.37606490552253
+        },
+        "shopperLocation":{
+          "latitude":23.8397743,
+          "longitude":90.3757784
+        },
+        "shopId":"5e3b1dabe991a22c1f3a098c"
+      }],
+    "totalPayToShop":9150,
+    "totalDiscount":0,
+    "totalDeliveryFee":280,
+    "totalShopperWillPay":9430,
+    "amountByShop":[
+      {
+        "key":"Anwar General Store (Rupnagar Abashik)",
+        "value":"6481"
+      }]
+  }
+}
+```
