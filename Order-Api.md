@@ -26,7 +26,7 @@ Body:
     }
 ```
 ## Order Update
-Api [Http Post]: `api/ordertracking/app/order/update`
+**[Api Http Post]**: `api/ordertracking/app/order/update`
 
 Request Payload at body:
 ```json
