@@ -40,6 +40,7 @@ Request Payload at body:
             "unitPrice" : 133, 
             "packName" : "12pcs", 
             "packId" : "5e47d71ca02d891390c4d098", 
+            "productCode" : "vri-019775"
         }, 
         {
             "name" : "Chicken Eggs (Layer)", 
@@ -47,6 +48,7 @@ Request Payload at body:
             "unitPrice" : 114, 
             "packName" : "12pcs", 
             "packId" : "5e47d71aa02d891390c4d06e", 
+            "productCode" : "vri-019774"
         }, 
     ], 
     "isScheduleDelivery" : true, 
@@ -133,15 +135,17 @@ Body:
           "quantity":1,
           "unitPrice":665,
           "packName":"Bangla Pack Name",
-          "packId":"5e47d6faa02d891390c4ccb5"
+          "packId":"5e47d6faa02d891390c4ccb5",
+          "productCode" : "vri-019775"
         },
         {
           "_id":"5e8b73af5c4f0300160b3da6",
           "name":"Bangla Product Name",
           "quantity":1,
           "unitPrice":48,
-		  "packName":"Bangla Pack Name",	
-          "packId":"5e47d6f7a02d891390c4cc68"
+          "packName":"Bangla Pack Name",	
+          "packId":"5e47d6f7a02d891390c4cc68",
+          "productCode" : "vri-019775"
         },
         {
           "_id":"5e8b73af5c4f0300160b3da5",
@@ -149,7 +153,8 @@ Body:
           "quantity":1,
           "unitPrice":81,
           "packName":"Bangla Pack Name",
-          "packId":"5e47d6f9a02d891390c4cc99"
+          "packId":"5e47d6f9a02d891390c4cc99",
+          "productCode" : "vri-019775"
         }],
       "shopperName":"shuvo",
       "shopperPhone":"01756192523",
@@ -209,7 +214,8 @@ Response :
             "quantity":1,
             "unitPrice":220,
             "packName":"2ltr",
-            "packId":"5e47d6d8a02d891390c4c8e1"
+            "packId":"5e47d6d8a02d891390c4c8e1",
+            "productCode" : "vri-019775"
           },
           {
             "_id":"5e88a700ce00d600165a09c1",
@@ -217,7 +223,8 @@ Response :
             "quantity":1,
             "unitPrice":120,
             "packName":"1ltr",
-            "packId":"5e47d6d6a02d891390c4c8b0"
+            "packId":"5e47d6d6a02d891390c4c8b0",
+            "productCode" : "vri-019775"
           }],
         "shopperName":"Plabon",
         "shopperPhone":"01708459008",
@@ -272,7 +279,8 @@ Body:
           "quantity":1,
           "unitPrice":665,
           "packName":"Bangla Pack Name",
-          "packId":"5e47d6faa02d891390c4ccb5"
+          "packId":"5e47d6faa02d891390c4ccb5",
+          "productCode" : "vri-019775"
         },
         {
           "_id":"5e8b73af5c4f0300160b3da6",
@@ -280,7 +288,8 @@ Body:
           "quantity":1,
           "unitPrice":48,
 		  "packName":"Bangla Pack Name",	
-          "packId":"5e47d6f7a02d891390c4cc68"
+          "packId":"5e47d6f7a02d891390c4cc68",
+          "productCode" : "vri-019775"
         },
         {
           "_id":"5e8b73af5c4f0300160b3da5",
@@ -288,7 +297,8 @@ Body:
           "quantity":1,
           "unitPrice":81,
           "packName":"Bangla Pack Name",
-          "packId":"5e47d6f9a02d891390c4cc99"
+          "packId":"5e47d6f9a02d891390c4cc99",
+          "productCode" : "vri-019775"
         }],
       "shopperName":"shuvo",
       "shopperPhone":"01756192523",
