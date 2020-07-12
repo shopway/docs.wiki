@@ -36,3 +36,23 @@ We use gmaster ([https://gmaster.io/ ](https://gmaster.io/ )).
 ![https://github.com/shopway/docs/blob/master/QaDoc/BranchView.PNG](https://github.com/shopway/docs/blob/master/QaDoc/BranchView.PNG)
 * _**Note **_: Please Click On** Fetch ALL** (Under Fatch) and  **PULL** every time when you enter **Branch explorer**
 ![https://github.com/shopway/docs/blob/master/QaDoc/pullAndFetch.png](https://github.com/shopway/docs/blob/master/QaDoc/pullAndFetch.png)
+
+# Heroku
+We are using heroku as test/staging server. 
+B2C Admin Panel : [https://adminbtwocstage.herokuapp.com/](https://adminbtwocstage.herokuapp.com/)
+B2C Api Server URL : [https://apibtwocstage.herokuapp.com/](https://apibtwocstage.herokuapp.com/)
+
+**Before start testing you should take fresh build from appropriate git branch each time. **
+### Take Build:
+
+* Login heroku ([https://id.heroku.com/login](https://id.heroku.com/login)) with your credential and go to dashboard.
+* Select server which you want build
+  * **apibtwocstage** For B2C Api Server Build 
+  * **adminbtwocstage** for B2C Admin Panel
+* Select **Deploy** Tap
+* Select your branch from **Manual deploy** section
+* Click on Deploy Branch
+![https://github.com/shopway/docs/blob/master/QaDoc/HerokuDeploy.PNG](https://github.com/shopway/docs/blob/master/QaDoc/HerokuDeploy.PNG)
+It will take few minutes to complete build and deploy.
+
+ 
