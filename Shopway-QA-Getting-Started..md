@@ -43,7 +43,7 @@ B2C Admin Panel : [https://adminbtwocstage.herokuapp.com/](https://adminbtwocsta
 
 B2C Api Server URL : [https://apibtwocstage.herokuapp.com/](https://apibtwocstage.herokuapp.com/)
 
-** Before start testing you should take fresh build from appropriate git branch each time. **
+**Before start testing you should take fresh build from appropriate git branch each time.**
 ### Take Build:
 
 * Login heroku ([https://id.heroku.com/login](https://id.heroku.com/login)) with your credential and go to dashboard.
@@ -56,4 +56,17 @@ B2C Api Server URL : [https://apibtwocstage.herokuapp.com/](https://apibtwocstag
 ![https://github.com/shopway/docs/blob/master/QaDoc/HerokuDeploy.PNG](https://github.com/shopway/docs/blob/master/QaDoc/HerokuDeploy.PNG)
 It will take few minutes to complete build and deploy.
 
- 
+# Codemagic
+We use codemagic to build our mobile application.
+
+* Login codemagic([https://codemagic.io/login](https://codemagic.io/login)) with your github account
+* Go to Apps Section [https://codemagic.io/apps](https://codemagic.io/apps)
+* Click On **Start new Build**
+![https://github.com/shopway/docs/blob/master/QaDoc/newBuild.PNG](https://github.com/shopway/docs/blob/master/QaDoc/newBuild.PNG)
+* select appropriate branch which you want to take build
+* Click Start New Build.
+![https://github.com/shopway/docs/blob/master/QaDoc/selectAppBranch.PNG](https://github.com/shopway/docs/blob/master/QaDoc/selectAppBranch.PNG)
+* When Build is complete you will receive an email with app download link
+
+
+
