@@ -20,3 +20,4 @@ we have 6 Row.
 
 Note: if any issue is found during **IN QA** state that ticket will move to **SELECTED FOR DEVELOPMENT** column.
 
+![](https://github.com/shopway/docs/blob/master/QaDoc/jiraBoard.PNG)
