@@ -40,9 +40,10 @@ We use gmaster ([https://gmaster.io/ ](https://gmaster.io/ )).
 # Heroku
 We are using heroku as test/staging server. 
 B2C Admin Panel : [https://adminbtwocstage.herokuapp.com/](https://adminbtwocstage.herokuapp.com/)
+
 B2C Api Server URL : [https://apibtwocstage.herokuapp.com/](https://apibtwocstage.herokuapp.com/)
 
-**Before start testing you should take fresh build from appropriate git branch each time. **
+** Before start testing you should take fresh build from appropriate git branch each time. **
 ### Take Build:
 
 * Login heroku ([https://id.heroku.com/login](https://id.heroku.com/login)) with your credential and go to dashboard.
