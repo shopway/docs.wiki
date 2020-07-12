@@ -34,7 +34,7 @@ We use gmaster ([https://gmaster.io/ ](https://gmaster.io/ )).
 ![https://github.com/shopway/docs/blob/master/QaDoc/repository.PNG](https://github.com/shopway/docs/blob/master/QaDoc/repository.PNG)
 * Click on Branch explorer To View Branch`s
 ![https://github.com/shopway/docs/blob/master/QaDoc/BranchView.PNG](https://github.com/shopway/docs/blob/master/QaDoc/BranchView.PNG)
-* _**Note **_: Please Click On** Fetch ALL** (Under Fatch) and  **PULL** every time when you enter **Branch explorer**
+* **Note** : Please Click On **Fetch ALL** (Under Fatch) and  **PULL** every time when you enter **Branch explorer**
 ![https://github.com/shopway/docs/blob/master/QaDoc/pullAndFetch.png](https://github.com/shopway/docs/blob/master/QaDoc/pullAndFetch.png)
 
 # Heroku
